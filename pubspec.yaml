@@ -1,0 +1,54 @@
+name: card_passbook_scanner
+description: "Card & Passbook Scanner — OCR-powered scanner with manual parsing."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Dependency injection
+  get_it: ^7.7.0
+  injectable: ^2.4.4
+
+  # OCR + camera
+  google_mlkit_text_recognition: ^0.13.1
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2
+  image: ^4.2.0
+  path_provider: ^2.1.4
+  permission_handler: ^11.3.1
+
+  # Local encrypted storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  encrypt: ^5.0.3
+  flutter_secure_storage: ^9.2.2
+
+  # Animations + UI
+  lottie: ^3.1.2
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.2.1
+
+  # Functional core helpers
+  dartz: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
